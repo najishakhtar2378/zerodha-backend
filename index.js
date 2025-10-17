@@ -11,9 +11,13 @@ const PORT=process.env.PORT || 3002;
 const uri=process.env.MONGO_URL;
 const app=express();
 app.use(cors({
-  origin:['https://zerodha-frontend-gfnc.vercel.app/','https://zerodha-dashboard-sigma-seven.vercel.app/'],
-  credentials:true
+  origin: [
+    "https://zerodha-frontend-gfnc.vercel.app",
+    "https://zerodha-dashboard-sigma-seven.vercel.app"
+  ],
+  credentials: true,
 }));
+
 app.use(express.json())
 app.use(cookieParser());
 app.use(bodyParser.json());
